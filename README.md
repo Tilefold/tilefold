@@ -23,7 +23,7 @@ Please report them privately, to security@tilefold.com or with **Report a vulner
 
 ## What happens to an issue
 
-Each issue has one status label: **triage** (new), **needs info**, **confirmed**, **planned**, **blocked**, **released** or **won't do**. When a change ships, the issue names the version it is in. [How issues work](docs/how-issues-work.md) explains the rest.
+Each issue has one status label: **triage** (new), **needs info**, **confirmed**, **planned**, **blocked**, **released** or **won't do**. When a change ships, the issue names the version it is in, and [What's new](https://tilefold.com/whats-new.html) lists what each version brings. [How issues work](docs/how-issues-work.md) explains the rest.
 
 ## Get Tilefold
 
@@ -37,6 +37,7 @@ After that, Tilefold can keep itself up to date.
 | What                          | Where                                                                    |
 | ----------------------------- | ------------------------------------------------------------------------ |
 | Website                       | [tilefold.com](https://tilefold.com)                                     |
+| What's new in each version    | [tilefold.com/whats-new.html](https://tilefold.com/whats-new.html)       |
 | Help and guides               | [tilefold.com/docs](https://tilefold.com/docs/)                          |
 | Tile Tools, for writing tiles | [github.com/Tilefold/tile-tools](https://github.com/Tilefold/tile-tools) |
 
