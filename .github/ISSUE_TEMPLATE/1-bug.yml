@@ -1,0 +1,100 @@
+# Copyright (c) 2026 Tilefold
+# Author: Tilefold
+# All rights reserved.
+#
+# Issue form: a bug in the Tilefold app.
+
+name: "Bug"
+description: Something in Tilefold doesn't work as it should.
+labels: ["type: bug", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Please search the open issues first, in case it is already known.
+        Write in whichever language you are most comfortable with.
+
+        **Issues are public.** Leave out passwords, API keys, private code and anything else you wouldn't post online.
+  - type: input
+    id: version
+    attributes:
+      label: Tilefold version
+      description: "Shown in the status bar at the bottom of the window."
+      placeholder: "0.1.77"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Mac or Windows?
+      options:
+        - "Mac with Apple silicon"
+        - "Mac with Intel"
+        - "Windows"
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: macOS or Windows version
+      placeholder: "macOS 26.1, or Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part of Tilefold?
+      options:
+        - "Terminal, panes, tabs or the input box"
+        - "AI agents, folds, memory, skills or run cards"
+        - "Web pages or the document viewer"
+        - "Tiles"
+        - "Linked Macs, Chat or a Tilefold server"
+        - "Voice"
+        - "Settings, themes, shortcuts or languages"
+        - "Installing, updating or starting"
+        - "Website or help"
+        - "Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead. A screenshot helps; check it for private details first.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps, and whether it happens every time.
+      placeholder: |
+        1. Open a new tab
+        2. …
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: AI agent, if one was involved
+      placeholder: "Claude Code 2.1, Codex, Antigravity…"
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Error text
+      description: 'Optional. The message you saw, or what Copy details gives on the "Something went wrong" screen. Remove private paths, names and keys first.'
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues and this is not one of them.
+          required: true
+        - label: I removed anything private (keys, passwords, code, personal paths) from this report.
+          required: true

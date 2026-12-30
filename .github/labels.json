@@ -1,0 +1,84 @@
+{
+  "labels": [
+    {
+      "name": "type: bug",
+      "color": "d73a4a",
+      "description": "Something doesn't work as it should"
+    },
+    { "name": "type: idea", "color": "a2eeef", "description": "A new feature or an improvement" },
+    { "name": "status: triage", "color": "fbca04", "description": "New; not looked at yet" },
+    {
+      "name": "status: needs info",
+      "color": "f9d0c4",
+      "description": "Waiting for more detail from the reporter"
+    },
+    { "name": "status: confirmed", "color": "0052cc", "description": "Reproduced or accepted" },
+    {
+      "name": "status: planned",
+      "color": "5319e7",
+      "description": "Meant for an upcoming release"
+    },
+    {
+      "name": "status: blocked",
+      "color": "b60205",
+      "description": "Waiting on something outside this issue"
+    },
+    {
+      "name": "status: released",
+      "color": "0e8a16",
+      "description": "Fixed or shipped in a published release"
+    },
+    {
+      "name": "status: won't do",
+      "color": "cfd3d7",
+      "description": "Closed without a change, with the reason in the issue"
+    },
+    { "name": "system: macOS", "color": "bfd4f2", "description": "Happens on a Mac" },
+    { "name": "system: Windows", "color": "bfd4f2", "description": "Happens on Windows" },
+    {
+      "name": "area: terminal",
+      "color": "8b6cff",
+      "description": "The terminal, panes, tabs, sidebar and the input box"
+    },
+    {
+      "name": "area: agents",
+      "color": "8b6cff",
+      "description": "AI agents, folds, memory, skills, run cards and the Agent Room"
+    },
+    {
+      "name": "area: browser and viewer",
+      "color": "8b6cff",
+      "description": "Web pages, the document viewer and comments"
+    },
+    {
+      "name": "area: tiles",
+      "color": "8b6cff",
+      "description": "Installing and running tiles in the app"
+    },
+    {
+      "name": "area: linked computers",
+      "color": "8b6cff",
+      "description": "Linked Macs, Chat and Tilefold on a server"
+    },
+    {
+      "name": "area: voice",
+      "color": "8b6cff",
+      "description": "Dictation and voice conversations"
+    },
+    {
+      "name": "area: settings and looks",
+      "color": "8b6cff",
+      "description": "Settings, themes, shortcuts and languages"
+    },
+    {
+      "name": "area: install and updates",
+      "color": "8b6cff",
+      "description": "Installing, updating and starting Tilefold"
+    },
+    {
+      "name": "area: website and help",
+      "color": "0e8a8a",
+      "description": "tilefold.com and the help in the app"
+    }
+  ]
+}

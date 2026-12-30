@@ -1,0 +1,21 @@
+{
+  "name": "tilefold-issues",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks for the Tilefold issue tracker's forms and labels",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "format:check": "prettier --check ."
+  },
+  "author": "Tilefold <npm@tilefold.com>",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "vitest": "5.1.2",
+    "yaml": "2.9.1"
+  }
+}

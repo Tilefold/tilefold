@@ -1,0 +1,60 @@
+# Copyright (c) 2026 Tilefold
+# Author: Tilefold
+# All rights reserved.
+#
+# Issue form: an idea or an improvement for the Tilefold app.
+
+name: "Idea"
+description: Suggest a feature or an improvement for Tilefold.
+labels: ["type: idea", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. Please search the open issues first: if yours is there, add a 👍 to it instead of opening a new one.
+        Write in whichever language you are most comfortable with. Issues are public, so leave out anything private.
+        By sharing an idea, you agree that we may use it in Tilefold without payment.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part of Tilefold?
+      options:
+        - "Terminal, panes, tabs or the input box"
+        - "AI agents, folds, memory, skills or run cards"
+        - "Web pages or the document viewer"
+        - "Tiles"
+        - "Linked Macs, Chat or a Tilefold server"
+        - "Voice"
+        - "Settings, themes, shortcuts or languages"
+        - "Installing, updating or starting"
+        - "Website or help"
+        - "Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem or the way you work, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you picture it working.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead?
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues and this is not one of them.
+          required: true
