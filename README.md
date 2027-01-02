@@ -2,7 +2,7 @@
 
 The place to report bugs, share ideas and ask questions about Tilefold, the terminal for working with AI agents side by side.
 
-![Mac](https://img.shields.io/badge/macOS-Apple%20silicon%20and%20Intel-8b6cff) ![Windows](https://img.shields.io/badge/Windows-64--bit-4c8bf5) ![Languages](https://img.shields.io/badge/app%20languages-12-0e8a8a)
+![Mac](https://img.shields.io/badge/macOS-Apple%20silicon%20and%20Intel-8b6cff) ![Windows](https://img.shields.io/badge/Windows-64--bit-4c8bf5) ![Linux](https://img.shields.io/badge/Linux-AppImage%20and%20.deb-f5b451) ![Languages](https://img.shields.io/badge/app%20languages-12-0e8a8a)
 
 ## Report a bug or share an idea
 
@@ -29,8 +29,13 @@ Each issue has one status label: **triage** (new), **needs info**, **confirmed**
 
 - **Mac:** [download Tilefold for macOS](https://releases.tilefold.com/downloads/Tilefold.dmg). One download works on Apple silicon and Intel.
 - **Windows:** [download Tilefold for 64-bit Windows](https://releases.tilefold.com/downloads/Tilefold-Setup.exe).
+- **Linux:** you need Ubuntu 22.04 or a system at least as new. Take the `.deb` for Ubuntu and Debian, or the AppImage for other systems.
+  - Intel and AMD: [.deb](https://releases.tilefold.com/downloads/Tilefold-amd64.deb) or [AppImage](https://releases.tilefold.com/downloads/Tilefold-amd64.AppImage)
+  - Arm (64-bit): [.deb](https://releases.tilefold.com/downloads/Tilefold-arm64.deb) or [AppImage](https://releases.tilefold.com/downloads/Tilefold-aarch64.AppImage)
 
-After that, Tilefold can keep itself up to date.
+[Installing on Linux](https://tilefold.com/docs/getting-started-install.html#on-linux) has the steps. On Linux, agents can't yet use web pages open in Tilefold or speak their answers.
+
+Once installed, Tilefold can keep itself up to date.
 
 ## Links
 
@@ -41,6 +46,6 @@ After that, Tilefold can keep itself up to date.
 | Help and guides               | [tilefold.com/docs](https://tilefold.com/docs/)                          |
 | Tile Tools, for writing tiles | [github.com/Tilefold/tile-tools](https://github.com/Tilefold/tile-tools) |
 
-Copyright (c) 2026 Tilefold. All rights reserved.
+Copyright (c) 2027 Tilefold. All rights reserved.
 
-Last updated: 2026-12-30 by Tilefold
+Last updated: 2027-01-02 by Tilefold

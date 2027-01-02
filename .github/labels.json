@@ -35,6 +35,7 @@
     },
     { "name": "system: macOS", "color": "bfd4f2", "description": "Happens on a Mac" },
     { "name": "system: Windows", "color": "bfd4f2", "description": "Happens on Windows" },
+    { "name": "system: Linux", "color": "bfd4f2", "description": "Happens on Linux" },
     {
       "name": "area: terminal",
       "color": "8b6cff",

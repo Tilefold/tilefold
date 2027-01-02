@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Tilefold
+# Copyright (c) 2027 Tilefold
 # Author: Tilefold
 # All rights reserved.
 #
@@ -20,24 +20,26 @@ body:
     attributes:
       label: Tilefold version
       description: "Shown in the status bar at the bottom of the window."
-      placeholder: "0.1.77"
+      placeholder: "0.1.80"
     validations:
       required: true
   - type: dropdown
     id: system
     attributes:
-      label: Mac or Windows?
+      label: Mac, Windows or Linux?
       options:
         - "Mac with Apple silicon"
         - "Mac with Intel"
         - "Windows"
+        - "Linux, installed from the .deb"
+        - "Linux, AppImage"
     validations:
       required: true
   - type: input
     id: system-version
     attributes:
-      label: macOS or Windows version
-      placeholder: "macOS 26.1, or Windows 11 24H2"
+      label: System version
+      placeholder: "macOS 26.1, Windows 11 24H2, or Ubuntu 24.04 on Arm"
     validations:
       required: true
   - type: dropdown

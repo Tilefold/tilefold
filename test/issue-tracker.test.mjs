@@ -1,5 +1,5 @@
 /**
- * Copyright (c) 2026 Tilefold
+ * Copyright (c) 2027 Tilefold
  * Author: Tilefold
  * All rights reserved.
  *
@@ -49,7 +49,7 @@ describe("issue chooser", () => {
 
 describe.each(forms)("issue form $file", ({ text, form }) => {
   it("has what GitHub requires and a copyright header", () => {
-    expect(text.startsWith("# Copyright (c) 2026 Tilefold\n# Author: Tilefold\n")).toBe(true);
+    expect(text).toMatch(/^# Copyright \(c\) \d{4} Tilefold\n# Author: Tilefold\n/);
     expect(form.name).toBeTruthy();
     expect(form.description).toBeTruthy();
   });
@@ -96,6 +96,30 @@ describe("the forms together", () => {
     }
     const checks = field(bug, "checks").attributes.options;
     expect(checks.find((o) => /removed anything private/.test(o.label))?.required).toBe(true);
+  });
+});
+
+describe("Mac, Windows and Linux", () => {
+  const options = field(forms.find((f) => f.file === "1-bug.yml").form, "system").attributes
+    .options;
+
+  it.each([
+    ["Mac", "system: macOS"],
+    ["Windows", "system: Windows"],
+    ["Linux", "system: Linux"],
+  ])("%s can be picked in the bug form, has a label and a download", (system, label) => {
+    expect(options.some((o) => o.startsWith(system))).toBe(true);
+    expect(labels).toContain(label);
+    expect(read("README.md")).toContain(`- **${system}:**`);
+    expect(read("SECURITY.md")).toContain(system);
+  });
+
+  it("links all four Linux downloads", () => {
+    for (const file of ["amd64.deb", "amd64.AppImage", "arm64.deb", "aarch64.AppImage"]) {
+      expect(read("README.md")).toContain(
+        `https://releases.tilefold.com/downloads/Tilefold-${file})`,
+      );
+    }
   });
 });
 
